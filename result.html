@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+</head>
+<body>
+    <h2>Extracted Text (Demo)</h2>
+    <p>{{ text }}</p>
+
+    <h2>Summary (Demo)</h2>
+    <pre>{{ summary }}</pre>
+
+    {% if show_image %}
+    <h2>AI-Generated Summary Visualization</h2>
+    <img src="{{ url_for('static', filename='demo_summary.png') }}" alt="Summary Diagram" width="500">
+    {% endif %}
+
+    <br><br>
+    <a href="/">⬅ Upload Another File</a>
+</body>
+</html>
